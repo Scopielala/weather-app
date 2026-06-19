@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🌤 Weather App</h1>
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Search City....">
+            <button id="search-btn">Search</button>
+            <button id="unit-toggle">°C / °F</button>
+        </div>
+    </header>
+    <div id="search-history" class="search-history"></div>
+    <main>
+        <p id="loading" class="loading">Loading....</p>
+        <p id="error-message" class="error-message">City not found. Please try again.</p>
+        <section id="weather-display" class="weather-display">
+            <div class="weather-icon-container">
+                <span id="weather-icon" class="weather-icon"></span>
+            </div>
+            <h2 id="city-name"></h2>
+            <p id="temperature" class="temperature"></p>
+            <p id="weather-description" class="description"></p>
+        </section>
+        <section id="stats" class="stats">
+            <div class="stat-item">
+                <p class="stat-label">Humidity</p>
+                <p id="humidity" class="stat-value"></p>
+            </div>
+            <div class="stat-item">
+                <p class="stat-label">Wind</p>
+                <p id="wind-speed" class="stat-value"></p>
+            </div>
+            <div class="stat-item">
+                <p class="stat-label">UV Index</p>
+                <p id="uv-index" class="stat-value"></p>
+            </div>
+        </section>
+        <section id="forecast" class="forecast">
+            <h3 class="forecast-title">5-DAY FORECAST</h3>
+            <div id="forecast-container"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>
